@@ -17,7 +17,7 @@
           settings = {
             main = {
               capslock = "overload(control, esc)";
-              leftmeta = "timeout(overload(meta, M-f1), 100, layer(meta))";
+              #leftmeta = "timeout(overload(meta, M-f1), 100, layer(meta))";
               pause = "leftmeta";
             };
           };
