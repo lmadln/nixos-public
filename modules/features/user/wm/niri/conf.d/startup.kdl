@@ -9,9 +9,8 @@
 
 spawn-at-startup "easyeffects"
 spawn-at-startup "spotify"
-spawn-at-startup "v2rayN"
-
-spawn-at-startup "flatpak run com.pot_app.pot"
+spawn-at-startup "happ"
+spawn-at-startup "Skydimo"
 
 spawn-sh-at-startup "kitty --hold --app-id \"kitty opening\" fastfetch"
 

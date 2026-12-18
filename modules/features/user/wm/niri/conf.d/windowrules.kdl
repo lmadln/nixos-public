@@ -74,6 +74,8 @@ window-rule {
     match app-id="Spotify"
     match app-id="com.github.wwmm.easyeffects"
     match app-id="pot"
+    match app-id="Happ"
+    match app-id="Skydimo"
     exclude at-startup=false
 
     open-on-workspace "special"
